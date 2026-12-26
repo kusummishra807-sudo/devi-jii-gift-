@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Devi Jii ❤️</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ffb6c1,#ff4f81,#8e2455);
+  font-family: Arial,sans-serif;
+  color: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  padding: 30px 18px;
+  margin: 20px;
+  border-radius: 25px;
+  background: rgba(255,255,255,.18);
+  box-shadow: 0 8px 30px #70203c55;
+  width: 330px;
+}
+h1 { color: #fff2a8; }
+.gift {
+  font-size: 95px;
+  margin: 20px;
+  animation: bounce 1.5s infinite;
+}
+@keyframes bounce {
+  50% { transform: translateY(-12px); }
+}
+button {
+  background: #fff0a8;
+  color: #a51d50;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+}
+#surprise {
+  display: none;
+  font-size: 19px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+.flowers { font-size: 65px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🌸 Dear Devi Jii 🌸</h1>
+  <p>A little surprise is waiting for you...</p>
+  <div class="gift">🎁</div>
+  <button onclick="openGift()">Open Your Gift 💝</button>
+  <div id="surprise">
+    <div class="flowers">💐🌹🌷</div>
+    <h2>Happy New Year! ❤️</h2>
+    <p>
+      Aapki zindagi phoolon ki tarah khilti rahe.<br>
+      Har din khushiyon se bhara rahe.<br>
+      Aapki har wish poori ho.<br>
+      Hamesha muskurate rahiye! 🌸
+    </p>
+    <h2>With Love ❤️</h2>
+  </div>
+</div>
+<script>
+function openGift() {
+  document.getElementById("surprise").style.display = "block";
+}
+</script>
+</body>
+</html>
+
+HTML
